@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Language xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Name>Português (Brasil)</Name>
-  <Code>PB</Code>  <!--Tradução Marcelo 18/09/2026 Registro de alterações v0.2.6420.27780-->
+  <Code>PB</Code>  <!--Tradução Marcelo 19/12/2026 Registro de alterações v0.2.6435.27822-->
   <Reagents>
     <RecordReagent>
       <Key>Flour</Key>
@@ -4758,6 +4758,16 @@ RobotMode.None = 6 = Estado automático atribuído, exibido quando os compartime
     <RecordThing>
       <Key>ItemKitAdvancedFurnace</Key>
       <Value>Kit (Forno Avançado)</Value>
+      <Description />
+    </RecordThing>
+    <RecordThing>
+      <Key>StructureForge</Key>
+      <Value>Forja</Value>
+      <Description>A Forja requer um ambiente de gravidade zero para operar. Ela dobra a eficiência da produção de superligas, desde que as etapas de forjamento sejam seguidas corretamente. Assim que a forja atingir a faixa de temperatura e pressão adequada para a liga, puxe a alavanca de avanço. Em seguida, os indicadores de temperatura e pressão mostrarão o próximo parâmetro-alvo. A forja deve ser ajustada para esse parâmetro e, na sequência, a alavanca de avanço deve ser acionada para iniciar a etapa seguinte. Quando todas as etapas forem concluídas, as quatro luzes indicadoras ficarão azuis, e a eficiência de produção será dobrada. Caso os valores saiam da faixa de temperatura ou pressão exigida para a liga, o processo de forjamento será reiniciado..</Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitForge</Key>
+      <Value>Kit (Forja)</Value>
       <Description />
     </RecordThing>
     <RecordThing>
@@ -9787,6 +9797,11 @@ Todos os canos do suporte devem estar conectados, caso contrário, a unidade exi
       <Description />
     </RecordThing>
     <RecordThing>
+     <Key>ItemKitCrewModule</Key>
+      <Value>Kit (Módulo da Tripulação)</Value>
+      <Description />
+    </RecordThing>
+    <RecordThing>
       <Key>StructureCrewUmbilical</Key>
       <Value>Umbilical Conector</Value>
       <Description />
@@ -10118,11 +10133,6 @@ O processo de fermentação produz uma pequena quantidade de água poluída como
       <Description />
     </RecordThing>
     <RecordThing>
-      <Key>ItemKitCrewModuleCableConnector</Key>
-      <Value>Kit (Conector de Cabo do Módulo de Tripulação)</Value>
-      <Description />
-    </RecordThing>
-    <RecordThing>
       <Key>ItemKitCrewModuleScreen</Key>
       <Value>Kit (Tela do Módulo de Tripulação)</Value>
       <Description />
@@ -10222,7 +10232,8 @@ O que o Combustor produz depende inteiramente do que é inserido nele. Veja a p�
 	<RecordThing>
 	  <Key>ItemKitPowerPylon</Key>
 	  <Value>Kit (Poste de Energia)</Value>
-	<Description />
+	<Description>Constrói cada parte de uma linha de torres de transmissão de energia.
+	Dois kits erguem um {THING:StructurePowerPylon}, e um kit posiciona um {THING:StructurePowerPylonTerminus}.</Description>
 	</RecordThing>
 	<RecordThing>
 	  <Key>StructurePowerPylon</Key>
@@ -10284,8 +10295,31 @@ Um trecho só pode ter o comprimento permitido pela bobina carregada no instalad
 	<RecordThing>
 	  <Key>StructurePowerPylonTerminus</Key>
 	  <Value>Terminal do Poste de Energia</Value>
-	  <Description />
-	</RecordThing>
+     <Description>Conecta uma linha de torre de energia a uma rede de cabos comum.
+
+O terminal é considerado um trecho de cabo superpesado; portanto, tudo o que estiver acessível por meio dessa linha passa a integrar uma única rede, junto com todos os elementos conectados ao terminal.
+
+Ele possui um único nó, que consome uma unidade de {THING:ItemCableCoilSuperHeavy}. Um terminal não pode ser conectado diretamente a outro terminal; a linha precisa passar por, pelo menos, uma {THING:StructurePowerPylon}.</Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitPylonMicrowaveOrbital</Key>
+      <Value>Kit (Torre de Micro-ondas Orbital)</Value>
+      <Description>Os Pilares de Micro-ondas podem ser usados para transmitir energia e dados entre uma estação terrestre e uma estação orbital. Assim como os Pilares de Energia, eles interligam duas redes de cabos, permitindo a comunicação com a estação orbital ou o direcionamento do excesso de energia solar para a Terra.
+
+O Pilar de Micro-ondas Terrestre precisa de uma visão desobstruída do céu, e o Pilar de Micro-ondas Orbital precisa de uma visão desobstruída do solo. Use o parafuso para selecionar um alvo e, em seguida, puxe a alavanca para conectar as redes. Bloquear o caminho em qualquer uma das extremidades interrompe a conexão.</Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>StructurePowerPylonMicrowaveOrbital</Key>
+      <Value>Poste de Micro-ondas Orbital</Value>
+      <Description>Os Postes de Micro-ondas podem ser usados para transmitir energia e dados entre uma estação terrestre e uma estação orbital. Assim como os Postes de Energia, os Postes de Micro-ondas conectam e integram duas redes de cabos, permitindo que você se comunique com sua estação orbital ou transmita o excesso de energia solar da órbita para a superfície. Um Poste de Micro-ondas Orbital só pode ser construído em órbita baixa e se conecta a um {THING:StructurePowerPylonMicrowaveGround}. Ele precisa ter uma linha de visão desobstruída até a superfície. Use o parafuso para definir o alvo e, em seguida, puxe a alavanca para ativar a conexão. Desligar qualquer um dos postes ou obstruir o caminho de qualquer um deles interromperá a conexão. O alvo não pode ser alterado enquanto o poste estiver ligado.
+      </Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>StructurePowerPylonMicrowaveGround</Key>
+      <Value>Poste de Micro-ondas Terrestre</Value>
+      <Description>Os Postes de Micro-ondas podem ser usados para transmitir energia e dados entre uma estação terrestre e uma estação orbital. Assim como os Postes de Energia, os Postes de Micro-ondas conectam e integram duas redes de cabos, permitindo que você se comunique com sua estação orbital ou transmita o excesso de energia solar da órbita para a superfície. O Poste de Micro-ondas Terrestre é construído na superfície e se conecta a um {THING:StructurePowerPylonMicrowaveOrbital}. Ele precisa ter uma linha de visão desobstruída para o céu. Use o parafuso para definir o alvo e, em seguida, puxe a alavanca para ativar a conexão. Desligar qualquer um dos postes ou obstruir o caminho de qualquer um deles interromperá a conexão. O alvo não pode ser alterado enquanto o poste estiver ligado.
+      </Description>
+    </RecordThing>							   
   </Things>
   <Slots>
     <Record>
@@ -28783,15 +28817,15 @@ Status: {LOCAL:StatusValue}</Value>
     </Record>
     <Record>
       <Key>StationpediaOkFoodQuality</Key>
-      <Value>Ok</Value>
+      <Value>&lt;color=orange&gt;Ok&lt;/color&gt;</Value>
     </Record>
     <Record>
       <Key>StationpediaGoodFoodQuality</Key>
-      <Value>Boa (+25% de hidratação)</Value>
+      <Value>&lt;color=yellow&gt;Boa&lt;/color&gt; (+25% de hidratação)</Value>
     </Record>
     <Record>
       <Key>StationpediaSuperiorFoodQuality</Key>
-      <Value>Excelente (+75% de hidratação)</Value>
+      <Value>&lt;color=green&gt;Ótima&lt;/color&gt; (+75% de hidratação)</Value>
     </Record>
     <Record>
       <Key>TooltipLowFoodQuality</Key>
@@ -30644,6 +30678,10 @@ Status: {LOCAL:StatusValue}</Value>
       <Value>O {LOCAL:Item} fornece {LOCAL:Power} de energia</Value>
     </Record>
     <Record>
+      <Key>PayloadWeldToOpenClose</Key>
+      <Value>Ferramenta de soldagem necessária para abrir/fechar</Value>			 
+    </Record>
+    <Record>
       <Key>CanReplaceFuselage</Key>
       <Value>Pode substituir outras fuselagens quando estiver segurando um {LOCAL:Tool}</Value>
     </Record>
@@ -30746,6 +30784,30 @@ Status: {LOCAL:StatusValue}</Value>
     <Record>
       <Key>DeviceNoPayload</Key>
       <Value>{LOCAL:Thing} não possui carga</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayPayloadNotSealed</Key>
+      <Value>A carga deve estar totalmente soldada</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayDropPathBlocked</Key>
+      <Value>O caminho de lançamento está obstruído</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayReady</Key>
+      <Value>Pronto para implantação</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayDeploying</Key>
+      <Value>Em implantação</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayTargetX</Key>
+      <Value>Alvo X &lt;color=green&gt;{0} m&lt;/color&gt;</Value>
+    </Record>
+    <Record>
+      <Key>PayloadBayTargetZ</Key>
+      <Value>Alvo Z &lt;color=green&gt;{0} m&lt;/color&gt;</Value>
     </Record>
     <Record>
       <Key>EntityStarving</Key>
@@ -31071,6 +31133,312 @@ Status: {LOCAL:StatusValue}</Value>
       <Key>ActionTarget</Key>
       <Value>Destino </Value>
     </Record>
+    <Record>
+      <Key>CrewChairHeading</Key>
+      <Value>Conexão da Tela</Value>
+    </Record>
+    <Record>
+      <Key>CrewChairDescription</Key>
+      <Value>Atualmente conectado a {LOCAL:Thing}</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeCurrentNodeType</Key>
+      <Value>Retorna o tipo de nó como um número inteiro para a localização atual de um foguete</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeTargetNodeType</Key>
+      <Value>Retorna o tipo de nó como um número inteiro para a localização de destino de um foguete</Value>
+    </Record>
+    <Record>
+      <Key>LogicTypeEnergyConvected</Key>
+      <Value>A energia transferida por convecção com o ambiente durante o último ciclo atmosférico, em Joules. Valores positivos removem calor da atmosfera interna (resfriamento); valores negativos adicionam calor.</Value>			 
+    </Record>
+    <Record>
+      <Key>LogicTypeEnergyRadiated</Key>
+      <Value>A energia irradiada para o ambiente durante o último ciclo atmosférico, em Joules, descontado o aquecimento solar. Valores positivos removem calor da atmosfera interna (resfriamento); valores negativos adicionam calor.</Value>
+    </Record>
+    <Record>
+      <Key>Inject</Key>
+      <Value>Injetar</Value>
+    </Record>
+    <Record>
+      <Key>ForceDefecate</Key>
+      <Value>Forçar Defecação</Value>
+    </Record>
+    <Record>
+      <Key>GForce</Key>
+      <Value>Força G</Value>
+    </Record>
+    <Record>
+      <Key>BreathingEfficiency</Key>
+      <Value>Respiração</Value>
+    </Record>
+    <Record>
+      <Key>UndergoingAcceleration</Key>
+      <Value>Sob forte aceleração.</Value>
+    </Record>
+    <Record>
+      <Key>MedicalEffectsDescription</Key>
+      <Value>Os efeitos foram induzidos artificialmente</Value>
+    </Record>
+    <Record>
+      <Key>CryoStatusHeading</Key>
+      <Value>Status</Value>
+    </Record>
+    <Record>
+      <Key>HealingHeading</Key>
+      <Value>Cicatrização Induzida Medicamente</Value>
+    </Record>
+    <Record>
+      <Key>CryogenicHealingHeading</Key>
+      <Value>Cicatrização Criogênica</Value>
+    </Record>
+    <Record>
+      <Key>StimulantHeading</Key>
+      <Value>Estimulante Induzido Medicamente</Value>
+    </Record>
+    <Record>
+      <Key>LifeSuspendedHeader</Key>
+      <Value>Vida Suspensa</Value>
+    </Record>
+    <Record>
+      <Key>LifeSuspendedDescription</Key>
+      <Value>Os processos metabólicos estão suspensos.</Value>
+    </Record>
+    <Record>
+      <Key>StunnedHeading</Key>
+      <Value>Atordoamento Induzido Medicamente</Value>
+    </Record>
+    <Record>
+      <Key>SanitationDescription</Key>
+      <Value>Você precisa ir ao banheiro em breve. Encontre um &lt;color=yellow&gt;vaso sanitário&lt;/color&gt;
+ou use um &lt;color=yellow&gt;saco de resíduos&lt;/color&gt; para fazer suas necessidades. Caso contrário, poderá sujar seu &lt;color=yellow&gt;traje&lt;/color&gt;.</Value>
+    </Record>
+    <Record>
+      <Key>SoiledHeading</Key>
+      <Value>Ambiente Contaminado</Value>
+    </Record>
+    <Record>
+      <Key>SoiledDescription</Key>
+      <Value>O ambiente atual está expondo você à &lt;color=orange&gt;água poluída&lt;/color&gt;. 
+Você precisa se afastar ou lavar seu &lt;color=yellow&gt;traje&lt;/color&gt; para remover a contaminação.</Value>
+    </Record>
+    <Record>
+      <Key>SanitationPacketFull</Key>
+      <Value>{LOCAL:Thing} está cheio</Value>
+    </Record>
+    <Record>
+      <Key>DefecateSuitFail</Key>
+      <Value>Falha: Usando traje</Value>
+    </Record>
+    <Record>
+      <Key>DefecateNeedFail</Key>
+      <Value>Falha: Sem necessidade</Value>
+    </Record>
+    <Record>
+      <Key>DefecatePacketFull</Key>
+      <Value>Falha: Saco cheio</Value>
+    </Record>
+    <Record>
+      <Key>DifficultyCannotDefecateThroughSuit</Key>
+      <Value>&lt;color=yellow&gt;Defecar&lt;/color&gt; através de um &lt;color=white&gt;Traje&lt;/color&gt; está &lt;color=red&gt;desativado&lt;/color&gt;</Value>
+    </Record>
+    <Record>
+      <Key>GravityDescription</Key>
+      <Value>A aceleração gravitacional que atua sobre o foguete, em m/s.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionHealthDamage</Key>
+      <Value>A quantidade total de dano à saúde da entidade</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionStunDamage</Key>
+      <Value>A quantidade de dano por atordoamento da entidade</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionDispense</Key>
+      <Value>O dispositivo realizará uma única dispensação. Usado no modo lógico para dispositivos de exportação.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionDispenseSlot</Key>
+      <Value>Defina o índice de um item armazenado para dispensar esse item específico uma única vez. Após dispensá-lo, o dispositivo redefine este valor para -1. O valor -1 indica que o dispositivo está inativo.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionSettingInput2</Key>
+      <Value>A configuração da entrada 2.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionSettingOutput2</Key>
+      <Value>A configuração da saída 2.</Value>
+    </Record>
+    <Record>
+      <Key>LogicDescriptionAdvance</Key>
+      <Value>Defina como 1 para acionar a alavanca de avanço e passar o processo para a próxima etapa.</Value>
+    </Record>
+    <Record>
+      <Key>ForgeRequiresZeroGravity</Key>
+      <Value>Requer gravidade zero para funcionar.</Value>
+    </Record>
+    <Record>
+      <Key>ForgeAdvance</Key>
+      <Value>Avançar</Value>
+    </Record>
+    <Record>
+      <Key>ForgeTargetTemperature</Key>
+      <Value>Temperatura {LOCAL:Current} Alvo {LOCAL:Min} - {LOCAL:Max}</Value>
+    </Record>
+    <Record>
+      <Key>ForgeTargetPressure</Key>
+      <Value>Pressão {LOCAL:Current} Alvo {LOCAL:Min} - {LOCAL:Max}</Value>
+    </Record>
+    <Record>
+      <Key>DeviceOutputCrewModule</Key>
+      <Value>Realizará a &lt;color=white&gt;saída&lt;/color&gt; em {LOCAL:Thing}</Value>
+    </Record>
+    <Record>
+      <Key>CableRunTooLong</Key>
+      <Value>O trecho de cabo é muito longo</Value>
+    </Record>
+    <Record>
+      <Key>CableRunNoValidTarget</Key>
+      <Value>Nenhum destino válido para instalar o cabo</Value>
+    </Record>
+    <Record>
+      <Key>CableRunNotEnoughCable</Key>
+      <Value>Quantidade insuficiente de &lt;color=green&gt;{LOCAL:Coil}&lt;/color&gt; (&lt;color=yellow&gt;{LOCAL:Count}&lt;/color&gt;) para esta instalação</Value>
+    </Record>
+    <Record>
+      <Key>CableRunLength</Key>
+      <Value>Instalando &lt;color=yellow&gt;{LOCAL:Count}&lt;/color&gt; x {LOCAL:Cable} (custo: &lt;color=yellow&gt;{LOCAL:Cost}&lt;/color&gt; x &lt;color=green&gt;{LOCAL:Coil}&lt;/color&gt;)</Value>
+    </Record>
+    <Record>
+      <Key>LoadingScreenDeserializingPylons</Key>
+      <Value>Carregando postes de energia</Value>
+    </Record>
+    <Record>
+      <Key>CableRunNoCoil</Key>
+      <Value>Nenhuma bobina de cabo disponível para instalação</Value>
+    </Record>
+    <Record>
+      <Key>BulkheadMustBeCentered</Key>
+      <Value>Uma &lt;color=green&gt;Antepara da Tripulação&lt;/color&gt; deve ser instalada na coluna central da &lt;color=green&gt;Fuselagem&lt;/color&gt;</Value>
+    </Record>
+    <Record>
+      <Key>UnableToDeploy</Key>
+      <Value>Não foi possível implantar</Value>
+    </Record>
+    <Record>
+      <Key>DeviceOutputNetworkInvalid</Key>
+      <Value>A rede de &lt;color=yellow&gt;saída&lt;/color&gt; é inválida</Value>
+    </Record>
+    <Record>
+      <Key>RocketLowOrbit</Key>
+      <Value>Órbita Baixa</Value>
+    </Record>
+    <Record>
+      <Key>RocketActionDeploying</Key>
+      <Value>Em implantação</Value>
+    </Record>
+    <Record>
+      <Key>DeviceNetworkInvalidSpecified</Key>
+      <Value>A rede &lt;color=yellow&gt;{LOCAL:NETWORK}&lt;/color&gt; é inválida</Value>
+    </Record>
+    <Record>
+      <Key>OrSubstitute</Key>
+      <Value> ou {LOCAL:Value}</Value>
+    </Record>
+    <Record>
+      <Key>NoNeedToEat</Key>
+      <Value>A &lt;color=green&gt;Fome&lt;/color&gt; está desativada</Value>
+    </Record>
+    <Record>
+      <Key>NoNeedToDrink</Key>
+      <Value>A &lt;color=green&gt;Sede&lt;/color&gt; está desativada</Value>
+    </Record>
+    <Record>
+      <Key>PylonLink</Key>
+      <Value>Conectar</Value>
+    </Record>
+    <Record>
+      <Key>PylonStartLink</Key>
+      <Value>Iniciar Conexão</Value>
+    </Record>
+    <Record>
+      <Key>PylonCompleteLink</Key>
+      <Value>Concluir Conexão - {LOCAL:Quantity} Cabos</Value>
+    </Record>
+    <Record>
+      <Key>PylonUnlink</Key>
+      <Value>Desconectar</Value>
+    </Record>
+    <Record>
+      <Key>ConnectionLimitReached</Key>
+      <Value>Limite de conexões atingido</Value>
+    </Record>
+    <Record>
+      <Key>PylonStartNodeTooFar</Key>
+      <Value>O nó inicial está muito distante</Value>
+    </Record>
+    <Record>
+      <Key>PylonNeedCablesToLink</Key>
+      <Value>Você precisa de {LOCAL:Quantity} cabos para concluir a conexão</Value>
+    </Record>
+    <Record>
+      <Key>PylonCantConnect</Key>
+      <Value>Não foi possível conectar</Value>
+    </Record>
+    <Record>
+      <Key>PylonTerminusNeedsPylon</Key>
+      <Value>Os terminais devem ser conectados por meio de um poste</Value>
+    </Record>
+    <Record>
+      <Key>PylonPathObstructed</Key>
+      <Value>O caminho do cabo está obstruído</Value>
+    </Record>
+    <Record>
+      <Key>PylonNoConnectionsToUnlink</Key>
+      <Value>Não há conexões para desconectar</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNoTarget</Key>
+      <Value>Nenhum alvo definido</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonTargetLocked</Key>
+      <Value>Desligue para alterar o alvo</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNoTargetsAvailable</Key>
+      <Value>Não há torres disponíveis como alvo</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNeedsTarget</Key>
+      <Value>Selecione um alvo primeiro</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonTargetUnavailable</Key>
+      <Value>{LOCAL:Name} está indisponível</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonOrbitOnly</Key>
+      <Value>Só pode ser construído em órbita</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonGroundOnly</Key>
+      <Value>Não pode ser construído em órbita</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonNotInRocket</Key>
+      <Value>Não pode ser construído dentro de um foguete</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonPathBlocked</Key>
+      <Value>O caminho da Torre de Micro-ondas está obstruído por {LOCAL:Name}</Value>
+    </Record>
+    <Record>
+      <Key>MicrowavePylonPathBlockedTerrain</Key>
+      <Value>O caminho da Torre de Micro-ondas está obstruído pelo terreno</Value>
+    </Record>			
   </GameStrings>
   <GameTip />
 </Language>
