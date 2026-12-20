@@ -1,5 +1,5 @@
-Data 12/08/2026 Atualização Change Log v0.2.6428.27798
-Atualização sobre a Linha de Transmissão 12/08/2026
+Data 17/12/2026 Atualização Change Log 0.2.6435.27822
+Atualização sobre a órbita baixa: Módulos de tripulação e estações espaciais 17/12/2026
 
 Olá, comunidade Stationeers!
 
