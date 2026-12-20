@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Language xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Name>Português (Brasil)</Name>
-  <Code>PB</Code>  <!--Tradução Marcelo 19/12/2026 Registro de alterações v0.2.6435.27822-->
+  <Code>PB</Code>  <!---Tradução Marcelo 19/12/2026 Registro de alterações v0.2.6435.27822--->
   <Reagents>
     <RecordReagent>
       <Key>Flour</Key>
